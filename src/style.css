@@ -1,0 +1,15 @@
+@import 'tailwindcss';
+
+@media screen {
+    .body{
+        margin: 0%;
+        padding: 0;
+        box-sizing: border-box;
+        background-color:linear-gradient(rgb(14, 15, 15));
+    }
+    .header{
+        display: flex;
+    }
+
+}
+
